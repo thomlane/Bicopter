@@ -1,0 +1,748 @@
+{
+	"globsDependent" : 
+	[
+		{
+			"expression" : "C:/Users/LaneThompson/Desktop/Random/BiCop/*.cpp",
+			"paths" : 
+			[
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/BicopterDriver.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/BicopterPhysics.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/PID.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/CMakeFiles/4.4.3/CompilerIdCXX/CMakeCXXCompilerId.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/conan/test_package/test_package.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/benchmark/benchmark.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/config/version.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/config_ext/config.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/container/dense_map.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/container/dense_set.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/container/table.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/algorithm.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/any.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/bit.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/compressed_pair.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/concepts.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/enum.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/family.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/hashed_string.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/ident.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/iterator.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/memory.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/monostate.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/tuple.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/type_info.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/type_traits.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/core/utility.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/component.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/entity.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/group.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/handle.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/io.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/organizer.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/reactive_mixin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/registry.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/runtime_view.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/sigh_mixin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/snapshot.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/sparse_set.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/storage.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/storage_entity.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/storage_no_instance.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/storage_traits.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/utility.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity/view.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/entity_no_mixin/storage_traits.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/graph/adjacency_matrix.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/graph/dot.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/graph/flow.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/locator/locator.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_any.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_base.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_container.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_context.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_conv.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_ctor.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_custom.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_data.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_dereference.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_factory.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_func.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_handle.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_range.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_template.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_type.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/meta/meta_utility.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/poly/poly.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/process/process.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/process/scheduler.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/resource/resource.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/resource/resource_cache.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/resource/resource_loader.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/signal/delegate.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/signal/dispatcher.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/signal/emitter.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/signal/sigh.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl/functional.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl/iterator.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl/memory.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/algorithm.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/array.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/atomic.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/bit.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/cassert.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/compare.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/concepts.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/cstddef.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/cstdint.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/functional.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/iterator.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/memory.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/string.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/string_view.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/tuple.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/type_traits.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/utility.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/stl_ext/vector.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/entt/tools/davey.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/example/custom_identifier.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/example/entity_copy.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/example/reserved_bits.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/example/signal_less.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/dispatcher/plugin/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/dispatcher/plugin/plugin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/dispatcher/shared/lib.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/dispatcher/shared/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/emitter/plugin/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/emitter/plugin/plugin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/emitter/shared/lib.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/emitter/shared/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/locator/plugin/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/locator/plugin/plugin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/locator/shared/lib.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/locator/shared/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/meta/plugin/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/meta/plugin/plugin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/meta/plugin_std/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/meta/plugin_std/plugin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/meta/shared/lib.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/meta/shared/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/registry/plugin/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/registry/plugin/plugin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/registry/shared/lib.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/registry/shared/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/view/plugin/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/view/plugin/plugin.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/view/shared/lib.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/lib/view/shared/main.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/odr.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/test/snapshot/snapshot.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/application/application.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/application/context.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/meta/meta.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/system/command_system.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/system/imgui_system.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/system/input_system.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/system/movement_system.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/system/rendering_system.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-src/testbed/testbed.cpp",
+				"C:/Users/LaneThompson/Desktop/Random/BiCop/main.cpp"
+			],
+			"recurse" : true
+		}
+	],
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.4.3/CMakeSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.4.3/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/WindowsPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.4.3/CMakeRCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeRCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FetchContent.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/ExternalProject/shared_internal_commands.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindGit.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FetchContent/CMakeLists.cmake.in"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindGit.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FetchContent/CMakeLists.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.4.3/CMakeCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/CompilerFlags.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/AddIfFlagCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCompilerFlag.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckFlagCommonConfig.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/CMakeOptions.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDependentOption.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/EnumOption.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/ParseConfigHeader.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/src/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/GNUInstallDirs.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/JoinPaths.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/GlfwImport.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/LibraryConfigurations.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakePushCheckState.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindOpenGL.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/CompileDefinitions.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/InstallConfigurations.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/LibraryPathToLinkerFlags.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/raylib.pc.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/raylib-config-version.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/raylib-config.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/PopulateConfigVariablesLocally.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/cmake/PackConfigurations.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CPack.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CPackComponent.cmake"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Templates/CPackConfig.cmake.in"
+		},
+		{
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Templates/CPackConfig.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/src/external/glfw/CMakeLists.txt"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/GNUInstallDirs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeDependentOption.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckIncludeFile.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CheckCommon.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakePackageConfigHelpers.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/WriteBasicConfigVersionFile.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/src/external/glfw/CMake/glfw3Config.cmake.in"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/BasicConfigVersion-SameMajorVersion.cmake.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/src/external/glfw/src/CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/raylib-src/src/external/glfw/CMake/glfw3.pc.in"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/entt-src/CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/CMakeFiles/4.4.3/CMakeCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Windows-MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Linker/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-4.4/Modules/GNUInstallDirs.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/_deps/entt-src/src/entt/config/version.h"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "C:/Users/LaneThompson/Desktop/Random/BiCop/build",
+		"source" : "C:/Users/LaneThompson/Desktop/Random/BiCop"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}

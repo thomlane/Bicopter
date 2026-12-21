@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\LaneThompson\Desktop\Random\BiCop\build\_deps\raylib-subbuild\CMakeFiles\aeca02cacb3d9916c57b904c998b1b2c\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{308A343A-F0E4-32A2-83D7-B6E05E8013BA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

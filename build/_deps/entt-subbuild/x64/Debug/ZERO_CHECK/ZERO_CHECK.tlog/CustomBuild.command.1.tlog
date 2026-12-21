@@ -1,0 +1,10 @@
+^C:\USERS\LANETHOMPSON\DESKTOP\RANDOM\BICOP\BUILD\_DEPS\ENTT-SUBBUILD\CMAKEFILES\1AB6487C35B278DD980D456737FFCB28\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-subbuild -BC:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/LaneThompson/Desktop/Random/BiCop/build/_deps/entt-subbuild/entt-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
