@@ -2,6 +2,10 @@
 #include "raylib.h"
 #include <chrono>
 
+constexpr Vector3 up_dir = Vector3{ 0.0, 1.0, 0.0 };
+constexpr Vector3 right_dir = Vector3{ 1.0, 0.0, 0.0 };
+constexpr Vector3 forward_dir = Vector3{ 0.0, 0.0, -1.0 };
+
 using timepoint = std::chrono::steady_clock::time_point;
 struct FrameTime
 {
@@ -9,6 +13,8 @@ struct FrameTime
     double physicsDeltaTime = 0.0;
     double renderDeltaTime = 0.0;
     double physicsTimeAccumulator = 0.0;
+
+    double interpolationAlpha = 0.0;
 };
 
 struct Rotor
@@ -83,3 +89,5 @@ struct BicopterState
     Rotor left_rotor;
     Rotor right_rotor;
 };
+
+struct PreviousBicopterState : BicopterState {};

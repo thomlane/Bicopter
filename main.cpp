@@ -6,6 +6,7 @@
 #include "BicopterRenderer.hpp"
 #include "BicopterDriver.hpp"
 #include "BicopterPhysics.hpp"
+#include "RK2.hpp"
 
 void InitializeBicopter (entt::registry& registry, entt::entity& bicopter, const BicopterUserConfig& userConfig = {})
 {
@@ -43,11 +44,12 @@ void InitializeBicopter (entt::registry& registry, entt::entity& bicopter, const
     registry.emplace<BicopterConfig>(bicopter, config);
     registry.emplace<BicopterPhysics>(bicopter, physics);
     registry.emplace<BicopterState>(bicopter, state);
+    registry.emplace<PreviousBicopterState>(bicopter, state);
 }
 
 int main() {
     InitWindow(1280, 720, "Bicopter Viz");
-    SetTargetFPS(60);
+    SetTargetFPS(0);
 
     entt::registry registry;
     BicopterRenderer renderer;
@@ -69,16 +71,23 @@ int main() {
     auto lastFrameStartTime = std::chrono::steady_clock::now();
     BicopterInput input = {
         .right_rotor_input = {
-            .throttle = .495
+            .tilt_rad = 0,
+            .throttle = 0
         },
         .left_rotor_input = {
-            .throttle = .495
+            .tilt_rad = 0,
+            .throttle = 0
         }
     };
 
     while (!WindowShouldClose()) {
+        // double random_tilt_left = ((double)rand() / RAND_MAX - 0.5) * 0.1; // Random tilt in range [-0.05, 0.05]
+        // double random_tilt_right = ((double)rand() / RAND_MAX - 0.5) * 0.1; // Random tilt in range [-0.05, 0.05]
+        // input.left_rotor_input.tilt_rad += random_tilt_left;
+        // input.right_rotor_input.tilt_rad += random_tilt_right;
         const auto thisFrameStartTime = std::chrono::steady_clock::now();
         time.renderDeltaTime = std::chrono::duration<double>(thisFrameStartTime - lastFrameStartTime).count();
+        lastFrameStartTime = thisFrameStartTime;
         if (time.renderDeltaTime > 0.25) {
             time.renderDeltaTime = 0.25;
         }
@@ -87,11 +96,15 @@ int main() {
 
         // Step physics in deterministic 0.01s increments
         while (time.physicsTimeAccumulator >= physicsTick) {
-            UpdatePhysics(registry);
+            registry.view<const BicopterState, PreviousBicopterState>().each(
+                [](const BicopterState& current, PreviousBicopterState& previous) {
+                    static_cast<BicopterState&>(previous) = current;
+                });
             BicopterDriver::UpdateDriver(registry, input);
+            UpdatePhysics<RK2>(registry);
             time.physicsTimeAccumulator -= physicsTick;
         }
-
+        time.interpolationAlpha = time.physicsTimeAccumulator / physicsTick;
         renderer.drawScene(registry);
     }
 

@@ -2,12 +2,20 @@
 #include <entt/entt.hpp>
 #include <raylib.h>
 #include "BicopterStructs.hpp"
+#include "Integrator.hpp"
 
-constexpr Vector3 up_dir = Vector3{ 0.0, 1.0, 0.0 };
-constexpr Vector3 right_dir = Vector3{ 1.0, 0.0, 0.0 };
-constexpr Vector3 forward_dir = Vector3{ 0.0, 0.0, -1.0 };
+template<std::derived_from<Integrator> Integrator>
+inline void UpdatePhysics(entt::registry& registry)
+{
+    const double& deltaTime = registry.ctx().get<FrameTime>().physicsDeltaTime;
+    const double halfDeltaTime = deltaTime * 0.5;
+    auto view = registry.view<BicopterPhysics, BicopterState, BicopterConfig>();
+    for (auto [entity, physics, state, config] : view.each())
+    {
+        state = Integrator::ComputeNextState(deltaTime, physics, state, config);
+    }
+}
 
-void UpdatePhysics(entt::registry& registry);
 
 inline Vector3 ComputeBicopterInertia(const BicopterUserConfig& userConfig)
 {

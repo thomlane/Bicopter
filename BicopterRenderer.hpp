@@ -1,8 +1,11 @@
 #pragma once
 
-#include "raylib.h"
-#include "rlgl.h"
+#include <raylib.h>
+#include <rlgl.h>
 #include <cmath>
+#include<entt/entt.hpp>
+#include <raymath.h>
+#include "BicopterStructs.hpp"
 
 struct BicopterCamera
 {
@@ -23,23 +26,22 @@ public:
         // Grab the first entity with a BicopterCamera component
         auto camView = registry.view<const BicopterCamera>();
         if (camView.empty()) return;
-
+        
         const auto& activeCam = camView.get<const BicopterCamera>(camView.front()).camera;
-
+        
         BeginDrawing();
         ClearBackground(RAYWHITE);
-
+        
         BeginMode3D(activeCam);
-            DrawGrid(20, 1.0f);
-
-            // Render every entity that has a BicopterState component
-            auto craftView = registry.view<const BicopterState>();
-            for (auto entity : craftView) {
-                const auto& state = craftView.get<const BicopterState>(entity);
-                drawCraft(state);
-            }
+        DrawGrid(20, 1.0f);
+        
+        const double alpha = registry.ctx().get<FrameTime>().interpolationAlpha;
+        auto craftView = registry.view<const BicopterState, const PreviousBicopterState>();
+        for (auto [entity, current, previous] : craftView.each()) {
+            drawCraft(InterpolateState(previous, current, alpha));
+        }
         EndMode3D();
-
+        
         // Draw HUD for the player-controlled bicopter (or the first bicopter found)
         auto hudView = registry.view<const BicopterState, const HudTrackTag>();
         if (auto hudEntity = hudView.front(); hudEntity != entt::null) {
@@ -47,28 +49,37 @@ public:
         } else if (auto fallbackEntity = craftView.front(); fallbackEntity != entt::null) {
             drawHud(craftView.get<const BicopterState>(fallbackEntity));
         }
-
+        
         EndDrawing();
     }
-
+    
 private:
+    static Rotor LerpRotor(const Rotor& from, const Rotor& to, double alpha)
+    {
+        return { .tilt_rad = from.tilt_rad + (to.tilt_rad - from.tilt_rad) * alpha,
+                .throttle = from.throttle + (to.throttle - from.throttle) * alpha };
+    }
+    
+    static BicopterState InterpolateState(const BicopterState& previous, const BicopterState& current, double alpha)
+    {
+        BicopterState blended = current;
+        blended.position    = Vector3Lerp(previous.position, current.position, alpha);
+        blended.orientation = QuaternionSlerp(previous.orientation, current.orientation, alpha);
+        blended.left_rotor  = LerpRotor(previous.left_rotor, current.left_rotor, alpha);
+        blended.right_rotor = LerpRotor(previous.right_rotor, current.right_rotor, alpha);
+        return blended;
+    }
+
     void drawCraft(const BicopterState& state) const {
         rlPushMatrix();
             rlTranslatef(state.position.x, state.position.y, state.position.z);
-            Vector3 eulerRad = QuaternionToEuler(state.orientation);
-
-            float roll_rad  = eulerRad.x;
-            float pitch_rad = eulerRad.y;
-            float yaw_rad   = eulerRad.z;
-            // Apply craft attitude in Yaw -> Pitch -> Roll order (Y-up coordinate system)
-            rlRotatef(yaw_rad   * RAD2DEG, 0.0f, 1.0f, 0.0f);
-            rlRotatef(pitch_rad * RAD2DEG, 1.0f, 0.0f, 0.0f);
-            rlRotatef(roll_rad  * RAD2DEG, 0.0f, 0.0f, 1.0f);
+            Matrix rotation = QuaternionToMatrix(state.orientation);
+            rlMultMatrixf(MatrixToFloat(rotation));
 
             // Chassis cube + forward nose indicator
             DrawCube({ 0.0f, 0.0f, 0.0f }, 1.0f, 0.3f, 0.4f, DARKGRAY);
             DrawCubeWires({ 0.0f, 0.0f, 0.0f }, 1.0f, 0.3f, 0.4f, BLACK);
-            DrawLine3D({ 0.0f, 0.0f, 0.0f }, { 0.0f, 0.0f, 0.6f }, GREEN); // Forward (+Z)
+            DrawLine3D({ 0.0f, 0.0f, 0.0f }, { 0.0f, 0.0f, -0.6f }, GREEN); // Forward (-Z)
 
             // Left & right rotor assemblies
             drawRotor({ -0.8f, 0.1f, 0.0f }, state.left_rotor.tilt_rad,  state.left_rotor.throttle,  BLUE);
@@ -96,5 +107,11 @@ private:
                  state.left_rotor.tilt_rad * RAD2DEG, state.right_rotor.tilt_rad * RAD2DEG), 20, 45, 20, DARKGRAY);
         DrawText(TextFormat("Throttle L/R: %.0f%% / %.0f%%",
                  state.left_rotor.throttle * 100.0f, state.right_rotor.throttle * 100.0f), 20, 70, 20, DARKGRAY);
+        DrawText(TextFormat("Yaw: %.1f deg", QuaternionToEuler(state.orientation).y * RAD2DEG), 20, 95, 20, DARKGRAY);
+        DrawText(TextFormat("Pitch: %.1f deg", QuaternionToEuler(state.orientation).x * RAD2DEG), 20, 120, 20, DARKGRAY);
+        DrawText(TextFormat("Roll: %.1f deg", QuaternionToEuler(state.orientation).z * RAD2DEG), 20, 145, 20, DARKGRAY);
+        DrawText(TextFormat("Position: (%.2f, %.2f, %.2f)", state.position.x, state.position.y, state.position.z), 20, 170, 20, DARKGRAY);
+        DrawText(TextFormat("Velocity: (%.2f, %.2f, %.2f)", state.linear_velocity.x, state.linear_velocity.y, state.linear_velocity.z), 20, 220, 20, DARKGRAY);
+        DrawText(TextFormat("FPS: %d", GetFPS()), 20, 195, 20, DARKGRAY);
     }
 };

@@ -25,7 +25,7 @@ double PID::Derivative(double value, double  deltaTime)
     return d;
 }
 
-double PID::UpdatePID(double target, double current, double deltaTime, double feedforward = 0.0)
+double PID::UpdatePID(double target, double current, double deltaTime, double feedforward)
 {
     double error = target - current;
     return std::clamp(feedforward + Proportional(error) + Integral(error, deltaTime) + Derivative(current, deltaTime), min, max);
